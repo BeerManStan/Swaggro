@@ -1,0 +1,26 @@
+LIBRARY swaggro
+EXPORTS
+    expCreatePlugin=expCreatePlugin@4
+    expDestroyPlugin=expDestroyPlugin@4
+    expGetInterfaceVersion=expGetInterfaceVersion@0
+    sd_layout
+    sd_ready
+    sd_queue
+    sd_cancel
+    sd_result
+    sg_layout
+    sg_create
+    sg_destroy
+    sg_build
+    sp_message
+    sp_subscription
+    sp_device
+    sp_entity
+    sp_monsters
+    sp_name
+    sp_player
+    sp_context
+    sp_hold
+    sp_ui_constant
+    sp_ui_available
+    sp_ui

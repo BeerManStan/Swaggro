@@ -1,0 +1,59 @@
+{
+  "revision": "014069e4edaa6c2e03fdc794bcae6606a0da25fd",
+  "policy": "YAML ecosystem/family/species/template/spawn inheritance, legacy SQL pool ranges, and unconditional literal lifecycle setters. Unresolved script ranges use labeled defaults. Shared scripts and runtime changes are not exhaustively resolved.",
+  "unresolved": [
+    {
+      "file": "scripts/zones/Ilrusi_Atoll/mobs/Cursed_Chest.lua",
+      "fields": [
+        "sight",
+        "sound"
+      ]
+    },
+    {
+      "file": "scripts/zones/Bearclaw_Pinnacle/mobs/Snoll_Tzar.lua",
+      "fields": [
+        "sight"
+      ]
+    },
+    {
+      "file": "scripts/zones/Monarch_Linn/mobs/Razon.lua",
+      "fields": [
+        "magic"
+      ]
+    },
+    {
+      "file": "scripts/zones/Riverne-Site_B01/mobs/Chemical_Cook_Chemachiq.lua",
+      "fields": [
+        "sound"
+      ]
+    },
+    {
+      "file": "scripts/zones/Riverne-Site_B01/mobs/Ouryu_bv2.lua",
+      "fields": [
+        "sight",
+        "sound"
+      ]
+    },
+    {
+      "file": "scripts/zones/Riverne-Site_B01/mobs/Tiamat_bv2.lua",
+      "fields": [
+        "sight",
+        "sound"
+      ]
+    },
+    {
+      "file": "scripts/zones/Riverne-Site_B01/mobs/Jormungand_bv2.lua",
+      "fields": [
+        "sight",
+        "sound"
+      ]
+    },
+    {
+      "file": "scripts/zones/Riverne-Site_B01/mobs/Vrtra_bv2.lua",
+      "fields": [
+        "sight",
+        "sound"
+      ]
+    }
+  ]
+}

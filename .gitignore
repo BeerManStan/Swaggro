@@ -1,0 +1,13 @@
+*.dll
+*.exe
+*.obj
+*.pdb
+*.lib
+*.exp
+*.log
+*.pyc
+__pycache__/
+.zig-cache/
+.vs/
+/build/
+/dist/

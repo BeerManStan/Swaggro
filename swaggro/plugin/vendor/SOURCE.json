@@ -1,0 +1,110 @@
+{
+  "moonjit": {
+    "repository": "https://github.com/moonjit/moonjit",
+    "tag": "2.2.0",
+    "commit": "f409987a39f7552dcf426ca60cca97c30df7dc62",
+    "archive_sha256": "ca0af15184866f23baf454301739dc0b534220c777d647fa848506172528afba"
+  },
+  "ashita_lua": {
+    "repository": "https://github.com/AshitaXI/Ashita-v4beta",
+    "commit": "a8074265f9be39474d9a5a65c4994a3170b830cb",
+    "license": "GPL-3.0-or-later",
+    "files": [
+      {
+        "path": "d3d8.lua",
+        "sha": "82a0f961bb5abf5486b8edc0f17425cac3e9d20b",
+        "size": 39875
+      },
+      {
+        "path": "win32types.lua",
+        "sha": "e612d8c163165b42963fdf5a229f71ff8e76860c",
+        "size": 7226
+      },
+      {
+        "path": "d3d8/d3d8.lua",
+        "sha": "2a2a0439182cac37784d66ca9489d1b675b328b1",
+        "size": 13451
+      },
+      {
+        "path": "d3d8/d3d8caps.lua",
+        "sha": "7d83907932718d879ff703e36d6bfdf4590a1da4",
+        "size": 14376
+      },
+      {
+        "path": "d3d8/d3d8types.lua",
+        "sha": "eee6b767a9e9538b2c199c348eb21d7fcc3af72a",
+        "size": 38473
+      },
+      {
+        "path": "d3d8/d3dx8.lua",
+        "sha": "dcad428711c3b7d89c1d3818cc67180bf61b3e32",
+        "size": 35601
+      },
+      {
+        "path": "d3d8/interfaces/idirect3d8.lua",
+        "sha": "5adf4619a694747e45612bbb6a81b059fe3b5367",
+        "size": 6929
+      },
+      {
+        "path": "d3d8/interfaces/idirect3dbasetexture8.lua",
+        "sha": "0c9a95213c5bda30a537a5cb5d252b93b645fa6a",
+        "size": 3742
+      },
+      {
+        "path": "d3d8/interfaces/idirect3dcubetexture8.lua",
+        "sha": "7862b6037d2108cbf38590f62a8623ffc30a94ee",
+        "size": 5683
+      },
+      {
+        "path": "d3d8/interfaces/idirect3ddevice8.lua",
+        "sha": "13d7446dc7dd9a8809850d31e83679452afbacce",
+        "size": 35655
+      },
+      {
+        "path": "d3d8/interfaces/idirect3dindexbuffer8.lua",
+        "sha": "f8af98d947683ea8f3fd117779bbd0015d50fe75",
+        "size": 4249
+      },
+      {
+        "path": "d3d8/interfaces/idirect3dresource8.lua",
+        "sha": "57323076b3065771a4116b42267c1b9547a482ad",
+        "size": 4283
+      },
+      {
+        "path": "d3d8/interfaces/idirect3dsurface8.lua",
+        "sha": "63912d2c40b82fe618f5ed10ad442feac0a9b74e",
+        "size": 4832
+      },
+      {
+        "path": "d3d8/interfaces/idirect3dswapchain8.lua",
+        "sha": "5e0c6aaa59cce871f7065f00130b6912f299e3ec",
+        "size": 2771
+      },
+      {
+        "path": "d3d8/interfaces/idirect3dtexture8.lua",
+        "sha": "c0b15c9ab29dfbdac926fa19e51034dc3ced1872",
+        "size": 5377
+      },
+      {
+        "path": "d3d8/interfaces/idirect3dvertexbuffer8.lua",
+        "sha": "6a564319331a88cc638904c77645e8c55309835c",
+        "size": 4274
+      },
+      {
+        "path": "d3d8/interfaces/idirect3dvolume8.lua",
+        "sha": "12999dc58474c636e2412a24e826341c85b1a702",
+        "size": 4803
+      },
+      {
+        "path": "d3d8/interfaces/idirect3dvolumetexture8.lua",
+        "sha": "7d02f7389e48c1f91cc00141572fad3e12a3470c",
+        "size": 5519
+      },
+      {
+        "path": "d3d8/interfaces/iunknown.lua",
+        "sha": "d9ece03d0f463cc1a3d58a860e1234573f71ba54",
+        "size": 2022
+      }
+    ]
+  }
+}

@@ -1,0 +1,3 @@
+# Preserve exact third-party source and embedded module bytes across checkouts.
+* -text
+*.zip binary
