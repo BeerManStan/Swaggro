@@ -4,7 +4,21 @@
 
 Swaggro draws estimated monster detection areas on the ground in Final Fantasy XI. Target a monster to see what might attract it and which nearby monsters might join the fight.
 
-> **Swaggro v1.0.0 is not approved on Phoenix.** This source-only release is for staff review. Keep the plugin unloaded on Phoenix until staff approve this version. See the [official allowlist](https://phoenix-xi.com/approved-addons) and [server rules](https://phoenix-xi.com/rules).
+> **Swaggro v1.0.0 is not approved on Phoenix.** The files are provided for review. Keep the plugin unloaded on Phoenix until staff approve this version. See the [official allowlist](https://phoenix-xi.com/approved-addons) and [server rules](https://phoenix-xi.com/rules).
+
+## Preview
+
+The orange arc connects the targeted Tonberry Trailer to a Tonberry Imprecator that might join the fight. The panel shows the Imprecator 7.8 yalms south of the target.
+
+![A curved line connects two Tonberries. The target panel lists one possible link by sight.](docs/preview/possible-links.png)
+
+[View all five in-game screenshots](docs/screenshots.md) taken on a local development server with the v1.0.0 plugin.
+
+## Downloads
+
+The [v1.0.0 release](https://github.com/BeerManStan/Swaggro/releases/tag/v1.0.0) includes a [player ZIP](https://github.com/BeerManStan/Swaggro/releases/download/v1.0.0/Swaggro-v1.0.0.zip), the [standalone DLL](https://github.com/BeerManStan/Swaggro/releases/download/v1.0.0/swaggro.dll), and [SHA-256 checksums](https://github.com/BeerManStan/Swaggro/releases/download/v1.0.0/SHA256SUMS.txt). The ZIP contains the same DLL, instructions, and license notices. Reviewers can inspect the [exact source used for the build](https://github.com/BeerManStan/Swaggro/tree/5729821770531773a135e71114d4efa8632c13c2).
+
+Where use is permitted, close the client and copy `plugins/swaggro.dll` from the player ZIP into Ashita's `plugins` folder. Launch Ashita and enter `/load swaggro`, then `/swaggro` to open settings. Use `/unload swaggro` to unload the plugin.
 
 ## Reading the overlay
 
